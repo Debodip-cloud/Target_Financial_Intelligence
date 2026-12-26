@@ -1,0 +1,14 @@
+{
+  "name": "PAT Financial Intelligence",
+  "dataColors": [
+    "#147D79",
+    "#244763",
+    "#D28A42",
+    "#7A8F9E",
+    "#BA4651",
+    "#81B7B0"
+  ],
+  "background": "#F2F6F8",
+  "foreground": "#17354A",
+  "tableAccent": "#147D79"
+}
